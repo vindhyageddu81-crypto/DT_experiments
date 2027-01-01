@@ -1,1 +1,128 @@
 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Event Registration</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eaf2f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #243b55;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 400px;
+            background-color: white;
+            margin: 30px auto;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: #243b55;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 9px;
+            margin-top: 5px;
+            border: 1px solid gray;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            background-color: #243b55;
+            color: white;
+            padding: 12px;
+            border: none;
+            margin-top: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #f39c12;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #243b55;
+            color: white;
+            padding: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>College Fest 2027</h1>
+        <p>Celebrate Talent, Creativity and Innovation!</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Event Registration</h2>
+
+        <form>
+            <label>Student Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Roll Number:</label>
+            <input type="text" placeholder="Enter roll number" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter email" required>
+
+            <label>Department:</label>
+            <select required>
+                <option value="">Select Department</option>
+                <option>CSE</option>
+                <option>ECE</option>
+                <option>EEE</option>
+                <option>IT</option>
+                <option>Mechanical</option>
+            </select>
+
+            <label>Select Event:</label>
+            <select required>
+                <option value="">Choose Event</option>
+                <option>Dance</option>
+                <option>Singing</option>
+                <option>Quiz</option>
+                <option>Photography</option>
+                <option>Technical Events</option>
+            </select>
+
+            <label>Comments:</label>
+            <textarea placeholder="Any message..." rows="3"></textarea>
+
+            <button type="submit">Register Now</button>
+
+        </form>
+    </div>
+
+    <footer>
+        <p>© 2027 College Fest | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
